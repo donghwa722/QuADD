@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use QuADD in your research, please cite this software."
+type: software
+title: "QuADD: Quantum denoising diffusion with quantum attention"
+authors:
+  - family-names: Ji
+    given-names: Donghwa
+  - family-names: Yun
+    given-names: Minchan
+  - family-names: Kim
+    given-names: Beomjoon
+  - family-names: Jeong
+    given-names: Jongrok
+  - family-names: Song
+    given-names: Wooyeong
+license: MIT

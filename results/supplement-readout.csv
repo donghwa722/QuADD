@@ -1,0 +1,4 @@
+seed,gap_full,gap_traced,score_full,score_traced,both_full,both_traced,phase_gap_full,phase_gap_traced
+0,0.1667,0.0008,0.8752,0.5347,32,2,0.4506,0.0027
+100000,0.1143,-0.0011,0.7267,0.5452,31,1,0.2767,-0.0034
+200000,0.1698,-0.0010,0.8862,0.5414,31,0,0.4434,0.0005

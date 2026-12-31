@@ -1,0 +1,478 @@
+{
+  "fits": {
+    "collision-full-0": {
+      "schema": "QuADD",
+      "seed": 0,
+      "file": "collision-full-0.npz",
+      "sha256": "6805e91cff53157cfca07492a7909e6d19ec608db35f0853a056efe19f41e9bb",
+      "source": "Tests/runs/quantum_environment_q_readout_fresh/model.pt",
+      "source_sha256": "e3d938b1d7fa87feef19709b37647b0423090140ef94dc8a142500e6908ebc96"
+    },
+    "collision-full-1": {
+      "schema": "QuADD",
+      "seed": 100000,
+      "file": "collision-full-1.npz",
+      "sha256": "11640ba0472fa7e9cef36a050e71d75a8f3f58245a3f4eabc90bd170ddc8523c",
+      "source": "Tests/runs/environment_retained_initializations_20261218/seed_100000/model.pt",
+      "source_sha256": "932d4c066775c6ebcbd0e2302287987b9ed51af2d6225dba9c2392b49e428c5c"
+    },
+    "collision-full-2": {
+      "schema": "QuADD",
+      "seed": 200000,
+      "file": "collision-full-2.npz",
+      "sha256": "914052495f235dde2315aa414afb601e5386469bda487a6a6be78e0ccc3937f1",
+      "source": "Tests/runs/environment_retained_initializations_20261218/seed_200000/model.pt",
+      "source_sha256": "a2696064ebc0ab44351bbbebfaf41323e5e11e6c52739cba28f11992f17b4f20"
+    },
+    "collision-bypass-0": {
+      "schema": "Bypass",
+      "seed": 0,
+      "file": "collision-bypass-0.npz",
+      "sha256": "b6d0e702f0f1e6d6430669af2f8ca1d6cf69c9404fa88d0218d3dc7c3f3aa368",
+      "source": "Tests/runs/environment_bypass_20261222/seed_0/model.pt",
+      "source_sha256": "4556d2c0bd959916aabcea2a92e0b795f8aa628c68100974d452c24134e44d1c"
+    },
+    "collision-bypass-1": {
+      "schema": "Bypass",
+      "seed": 100000,
+      "file": "collision-bypass-1.npz",
+      "sha256": "1d5b76665775a05881675dbee21f306a5d23d40fda6dbfb56b0dad97ca417942",
+      "source": "Tests/runs/environment_bypass_20261222/seed_100000/model.pt",
+      "source_sha256": "bcc617ca213c4330e3a64343dee33243f8ef310474f9cd6e8f1f343582da4db8"
+    },
+    "collision-bypass-2": {
+      "schema": "Bypass",
+      "seed": 200000,
+      "file": "collision-bypass-2.npz",
+      "sha256": "2d8ec321ce587cb6f2b8f2ee8f3b32bf9d7c8caddcf371ca06c8a6c181bed8be",
+      "source": "Tests/runs/environment_bypass_20261222/seed_200000/model.pt",
+      "source_sha256": "ce5038c5288433355209bdcb1300260a11486a6c4b15ad8e4a2388e8f312376c"
+    },
+    "collision-traced-0": {
+      "schema": "TracedQuery",
+      "seed": 0,
+      "file": "collision-traced-0.npz",
+      "sha256": "a17598a44a7b122a71c9c43525a3e63ad2abc3528e6c164c8af26acbc48ee279",
+      "source": "Tests/runs/quantum_environment_traced_q_fresh_20261201/model.pt",
+      "source_sha256": "ad3ff118a981b233d152f96b3d93c409cbf04540b88d12588a23cc726ea8dce8"
+    },
+    "collision-traced-1": {
+      "schema": "TracedQuery",
+      "seed": 100000,
+      "file": "collision-traced-1.npz",
+      "sha256": "390094eb8639b904298bed3f73e3a1e1b330cfc4a8d377bbb808ccf774d037f0",
+      "source": "Tests/runs/environment_traced_replicates_20261223/seed_100000/model.pt",
+      "source_sha256": "6d4bc82c1a2a76d588885f4abaf45af7248eeaf7fc963baec236510fa0b6415a"
+    },
+    "collision-traced-2": {
+      "schema": "TracedQuery",
+      "seed": 200000,
+      "file": "collision-traced-2.npz",
+      "sha256": "fa2b29155d7bddd243b284b173b232abc6e055f65238269912c91c2866dfd46d",
+      "source": "Tests/runs/environment_traced_replicates_20261223/seed_200000/model.pt",
+      "source_sha256": "d55608fa6877f185aa5ba14b1ab46bb5a289020559e3bf10a0530923a3709aaf"
+    },
+    "collision-4q": {
+      "schema": "FourQubitQuADD",
+      "seed": 0,
+      "file": "collision-4q.npz",
+      "sha256": "84c5bd0e131b38f64ad25cb0477f3cfbba65d7514c15ff39dfbfaa6039840987",
+      "source": "Tests/runs/environment_four_qubit_20261223/model.pt",
+      "source_sha256": "f0c2e447a047574bfc7f390426f309f0f16efed7362637699f4d2c3d0de21492"
+    },
+    "thermal-full": {
+      "schema": "QuADD",
+      "seed": 0,
+      "file": "thermal-full.npz",
+      "sha256": "6b194355348ca38a51a9cf310ab3365c7d45a3c7f9eeb0da0a215e44780b253c",
+      "source": "Tests/runs/thermal_q_readout_fresh_20261130/model.pt",
+      "source_sha256": "5c18d65946c2b67ad8d83e9446936618d19287954bf9edc6c260fe2c555f0ff8"
+    },
+    "thermal-bypass": {
+      "schema": "Bypass",
+      "seed": 0,
+      "file": "thermal-bypass.npz",
+      "sha256": "8e5b36381312938fd9d2620e4285583ba28a724170716c2648e1e06f3b59df65",
+      "source": "Tests/runs/thermal_q_readout_bypass_20261201/model.pt",
+      "source_sha256": "dc1fd451ed4a2ed98878fc15eed8cabbcaaa99b5ce94a320e55ab2fbb23b11ac"
+    },
+    "thermal-dephased": {
+      "schema": "Dephased",
+      "seed": 0,
+      "file": "thermal-dephased.npz",
+      "sha256": "ab558492abf632aad4cb3bceef3af2ffc215e0920fcbdd328bda78152814a307",
+      "source": "Tests/runs/thermal_c2_dephased_20261217/model.pt",
+      "source_sha256": "888c5e47b720923c31cbd1001c766603affeff6bb6f7fc2e720e95bedc9301ac"
+    },
+    "thermal-deep-bypass": {
+      "schema": "DeepBypass",
+      "seed": 0,
+      "file": "thermal-deep-bypass.npz",
+      "sha256": "8a28bfe4c02b0ad8e8b280f6e79887bbc4caa53fbff24e347019f3eddbf848b9",
+      "source": "Tests/runs/thermal_c2_deep_bypass_20261217/model.pt",
+      "source_sha256": "0d1bf5655efa86f8e8b7a09a638cc3cfc564ba8810fc7b79ec50be5f4ee94a50"
+    },
+    "dephasing-full": {
+      "schema": "QuADD",
+      "seed": 0,
+      "file": "dephasing-full.npz",
+      "sha256": "8bfa7d3c83a4a47d12affc20ae738a8265d324a6109e05ef36ff9179e2685016",
+      "source": "Tests/runs/dephasing_q_readout_fresh_20261201/model/model.pt",
+      "source_sha256": "cb045955d01cc92d9fd26043e216a3b6062a5f39afd58497404c979408d6c365"
+    },
+    "dephasing-bypass": {
+      "schema": "Bypass",
+      "seed": 0,
+      "file": "dephasing-bypass.npz",
+      "sha256": "2ff8ce7ecdeee27d34acdea0bd90e61380d92e94a2e1687234d1f8f3d92c77a9",
+      "source": "Tests/runs/dephasing_q_readout_bypass_20261201/model/model.pt",
+      "source_sha256": "206e991642f4e0fd8a07ee8baac50cc724af7398734c8d9121fba845dd48e048"
+    }
+  },
+  "direct": {
+    "file": "direct.json",
+    "sha256": "efd71cdfcc45eab9a8add518353cd90184d4c83b7acd47645b5e96825e8e8b8c",
+    "source": "Tests/runs/quantum_environment_direct_p0_20261130/fit.json",
+    "source_sha256": "58ca0ccabdf9dcf2e148b31a3696b89b46cba5caac439e537be6821a526ec2fd"
+  },
+  "schemas": {
+    "TracedQuery": {
+      "extends": null,
+      "fields": {
+        "attention_schedule": {
+          "mode": "r1_off",
+          "probabilities_R1_to_RT": [0.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+        },
+        "beta_record": "SWAP outcome",
+        "bypass_condition": "computational zero ket",
+        "bypass_feedback": "zero features; no feedback variables at probability zero",
+        "bypass_outcome": [-1, -1, -1],
+        "checkpoint_layers": true,
+        "comparison": "fixed_bank",
+        "conditioning_interface": "actual pure quantum query in direct Q; learned query-independent K/V bank",
+        "denoiser_architecture": {
+          "chronological_blocks": [
+            "local RY/RX/RZ",
+            "all-pair RZZ",
+            "directed CRX"
+          ],
+          "coupling_feedback": "shared across attention outcomes; original local-angle feedback preserved",
+          "crx_edges_by_layer": [
+            [[0, 1], [0, 2], [0, 3], [0, 4], [0, 5], [0, 6], [1, 2], [1, 3], [1, 4], [1, 5], [1, 6], [2, 3], [2, 4], [2, 5], [2, 6], [3, 4], [3, 5], [3, 6], [4, 5], [4, 6], [5, 6]],
+            [[1, 0], [2, 0], [3, 0], [4, 0], [5, 0], [6, 0], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [3, 2], [4, 2], [5, 2], [6, 2], [4, 3], [5, 3], [6, 3], [5, 4], [6, 4], [6, 5]]
+          ],
+          "initialization": "original common parameters; added RZZ and CRX angles zero",
+          "rzz_edges": [[0, 1], [0, 2], [0, 3], [0, 4], [0, 5], [0, 6], [1, 2], [1, 3], [1, 4], [1, 5], [1, 6], [2, 3], [2, 4], [2, 5], [2, 6], [3, 4], [3, 5], [3, 6], [4, 5], [4, 6], [5, 6]]
+        },
+        "direct_query_input": "actual external query at every reverse step",
+        "feedback_encoding": "beta sign followed by MSB-first Fourier-index bit signs",
+        "feedback_features": 3,
+        "fixed_keys": false,
+        "fixed_reference_preparations_per_full_trajectory": 10,
+        "forward_rates": [0.005202826756624317, 0.03974686275907847, 0.11238200473286727, 0.2509599836996543, 0.536333239089039, 1.0],
+        "kv_preparation": {
+          "bank_training": "K/V circuit weights remain trainable at their own stage",
+          "chronological_blocks": [
+            "local RY/RX/RZ",
+            "ring RZZ"
+          ],
+          "input": "fixed computational-zero ket |0...0>; independent of external query",
+          "layers": 2,
+          "parameterization": "independent",
+          "phase_convention": "circuit amplitudes retained without per-ket rephasing",
+          "query_dependence": "none; common K/V within each reverse stage",
+          "r1": "no K/V circuits; computational-zero memory",
+          "sharing": "independent key/value slots and reverse stages"
+        },
+        "layers": 2,
+        "model_version": "query_independent_learned_bank_qmgm_v1_20261114",
+        "query_copies_per_full_trajectory": 6,
+        "reference_count": 4,
+        "simulator": "gatewise known-Q isometry; A_D basis columns contracted with recorded latent",
+        "steps": 6,
+        "system_qubits": 2
+      }
+    },
+    "QuADD": {
+      "extends": "TracedQuery",
+      "fields": {
+        "outgoing_query_readout": {
+          "basis": [
+            "X",
+            "X"
+          ],
+          "j_order": [
+            "++",
+            "+-",
+            "-+",
+            "--"
+          ],
+          "query_copies_added": 0,
+          "record": [
+            "alpha",
+            "beta",
+            "ell",
+            "4*m+j"
+          ],
+          "stages": [1, 2, 3, 4, 5, 6]
+        }
+      }
+    },
+    "Bypass": {
+      "extends": "QuADD",
+      "fields": {
+        "ablation_arm": "bypass",
+        "attention_active_stages": [],
+        "attention_bypass_stages": [1, 2, 3, 4, 5, 6],
+        "attention_schedule": {
+          "mode": "custom",
+          "probabilities_R1_to_RT": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+        },
+        "attention_variant": "fixed_bank_all_bypass_v1",
+        "beta_record": "not generated; every step uses the bypass label",
+        "bypass_feedback": "R1 None; retained R2..RT feedback tensors frozen with zero features",
+        "fixed_reference_preparations_per_full_trajectory": 0,
+        "inactive_modules": [
+          "key_preparations",
+          "value_preparations",
+          "query_features",
+          "denoiser feedback"
+        ],
+        "kv_preparation": {
+          "bank_training": "all K/V circuits frozen and excluded from the optimizer",
+          "chronological_blocks": [
+            "local RY/RX/RZ",
+            "ring RZZ"
+          ],
+          "execution": "retained tensors only; never prepared in this arm",
+          "input": "fixed computational-zero ket |0...0>; independent of external query",
+          "layers": 2,
+          "parameterization": "independent",
+          "phase_convention": "circuit amplitudes retained without per-ket rephasing",
+          "query_dependence": "none; common K/V within each reverse stage",
+          "r1": "no K/V circuits; computational-zero memory",
+          "sharing": "independent key/value slots and reverse stages"
+        },
+        "model_version": "fixed_bank_all_bypass_qmgm_v1_20261120",
+        "optimized_parameters": "current denoiser base parameters, excluding feedback"
+      }
+    },
+    "Dephased": {
+      "extends": "QuADD",
+      "fields": {
+        "ablation_arm": "dephased",
+        "attention_active_stages": [2, 3, 4, 5, 6],
+        "attention_bypass_stages": [1],
+        "attention_variant": "fixed_bank_index_dephased_v1",
+        "index_dephasing": {
+          "basis": "computational index basis before Fourier measurement",
+          "branch_rule": "sum unnormalized joint SC outputs over ell, divide by K, repeat for every ell at fixed beta",
+          "feedback": "native beta sign and MSB-first ell bit signs retained",
+          "operation": "nonselective; computational-index record discarded",
+          "retained_records": "beta, Fourier ell, denoising m, X-basis query j"
+        },
+        "model_version": "fixed_bank_index_dephased_qmgm_v1_20261120"
+      }
+    },
+    "DeepBypass": {
+      "extends": "Bypass",
+      "fields": {
+        "ablation_arm": "deep_bypass",
+        "bypass_feedback": "no feedback tensors in the expanded denoisers",
+        "denoiser_architecture": {
+          "chronological_blocks": [
+            "local RY/RX/RZ",
+            "all-pair RZZ",
+            "directed CRX"
+          ],
+          "coupling_feedback": "none",
+          "crx_edges_by_stage_and_layer_R1_to_R6": [
+            [
+              [[0, 1], [0, 2], [0, 3], [0, 4], [0, 5], [0, 6], [1, 2], [1, 3], [1, 4], [1, 5], [1, 6], [2, 3], [2, 4], [2, 5], [2, 6], [3, 4], [3, 5], [3, 6], [4, 5], [4, 6], [5, 6]],
+              [[1, 0], [2, 0], [3, 0], [4, 0], [5, 0], [6, 0], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [3, 2], [4, 2], [5, 2], [6, 2], [4, 3], [5, 3], [6, 3], [5, 4], [6, 4], [6, 5]],
+              [[0, 1], [0, 2], [0, 3], [0, 4], [0, 5], [0, 6], [1, 2], [1, 3], [1, 4], [1, 5], [1, 6], [2, 3], [2, 4], [2, 5], [2, 6], [3, 4], [3, 5], [3, 6], [4, 5], [4, 6], [5, 6]],
+              [[1, 0], [2, 0], [3, 0], [4, 0], [5, 0], [6, 0], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [3, 2], [4, 2], [5, 2], [6, 2], [4, 3], [5, 3], [6, 3], [5, 4], [6, 4], [6, 5]],
+              [[0, 1], [0, 2], [0, 3], [0, 4], [0, 5], [0, 6], [1, 2], [1, 3], [1, 4], [1, 5], [1, 6], [2, 3], [2, 4], [2, 5], [2, 6], [3, 4], [3, 5], [3, 6], [4, 5], [4, 6], [5, 6]]
+            ],
+            [
+              [[0, 1], [0, 2], [0, 3], [0, 4], [0, 5], [0, 6], [1, 2], [1, 3], [1, 4], [1, 5], [1, 6], [2, 3], [2, 4], [2, 5], [2, 6], [3, 4], [3, 5], [3, 6], [4, 5], [4, 6], [5, 6]],
+              [[1, 0], [2, 0], [3, 0], [4, 0], [5, 0], [6, 0], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [3, 2], [4, 2], [5, 2], [6, 2], [4, 3], [5, 3], [6, 3], [5, 4], [6, 4], [6, 5]],
+              [[0, 1], [0, 2], [0, 3], [0, 4], [0, 5], [0, 6], [1, 2], [1, 3], [1, 4], [1, 5], [1, 6], [2, 3], [2, 4], [2, 5], [2, 6], [3, 4], [3, 5], [3, 6], [4, 5], [4, 6], [5, 6]],
+              [[1, 0], [2, 0], [3, 0], [4, 0], [5, 0], [6, 0], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [3, 2], [4, 2], [5, 2], [6, 2], [4, 3], [5, 3], [6, 3], [5, 4], [6, 4], [6, 5]],
+              [[0, 1], [0, 2], [0, 3], [0, 4], [0, 5], [0, 6], [1, 2], [1, 3], [1, 4], [1, 5], [1, 6], [2, 3], [2, 4], [2, 5], [2, 6], [3, 4], [3, 5], [3, 6], [4, 5], [4, 6], [5, 6]]
+            ],
+            [
+              [[0, 1], [0, 2], [0, 3], [0, 4], [0, 5], [0, 6], [1, 2], [1, 3], [1, 4], [1, 5], [1, 6], [2, 3], [2, 4], [2, 5], [2, 6], [3, 4], [3, 5], [3, 6], [4, 5], [4, 6], [5, 6]],
+              [[1, 0], [2, 0], [3, 0], [4, 0], [5, 0], [6, 0], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [3, 2], [4, 2], [5, 2], [6, 2], [4, 3], [5, 3], [6, 3], [5, 4], [6, 4], [6, 5]],
+              [[0, 1], [0, 2], [0, 3], [0, 4], [0, 5], [0, 6], [1, 2], [1, 3], [1, 4], [1, 5], [1, 6], [2, 3], [2, 4], [2, 5], [2, 6], [3, 4], [3, 5], [3, 6], [4, 5], [4, 6], [5, 6]],
+              [[1, 0], [2, 0], [3, 0], [4, 0], [5, 0], [6, 0], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [3, 2], [4, 2], [5, 2], [6, 2], [4, 3], [5, 3], [6, 3], [5, 4], [6, 4], [6, 5]],
+              [[0, 1], [0, 2], [0, 3], [0, 4], [0, 5], [0, 6], [1, 2], [1, 3], [1, 4], [1, 5], [1, 6], [2, 3], [2, 4], [2, 5], [2, 6], [3, 4], [3, 5], [3, 6], [4, 5], [4, 6], [5, 6]]
+            ],
+            [
+              [[0, 1], [0, 2], [0, 3], [0, 4], [0, 5], [0, 6], [1, 2], [1, 3], [1, 4], [1, 5], [1, 6], [2, 3], [2, 4], [2, 5], [2, 6], [3, 4], [3, 5], [3, 6], [4, 5], [4, 6], [5, 6]],
+              [[1, 0], [2, 0], [3, 0], [4, 0], [5, 0], [6, 0], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [3, 2], [4, 2], [5, 2], [6, 2], [4, 3], [5, 3], [6, 3], [5, 4], [6, 4], [6, 5]],
+              [[0, 1], [0, 2], [0, 3], [0, 4], [0, 5], [0, 6], [1, 2], [1, 3], [1, 4], [1, 5], [1, 6], [2, 3], [2, 4], [2, 5], [2, 6], [3, 4], [3, 5], [3, 6], [4, 5], [4, 6], [5, 6]],
+              [[1, 0], [2, 0], [3, 0], [4, 0], [5, 0], [6, 0], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [3, 2], [4, 2], [5, 2], [6, 2], [4, 3], [5, 3], [6, 3], [5, 4], [6, 4], [6, 5]],
+              [[0, 1], [0, 2], [0, 3], [0, 4], [0, 5], [0, 6], [1, 2], [1, 3], [1, 4], [1, 5], [1, 6], [2, 3], [2, 4], [2, 5], [2, 6], [3, 4], [3, 5], [3, 6], [4, 5], [4, 6], [5, 6]]
+            ],
+            [
+              [[0, 1], [0, 2], [0, 3], [0, 4], [0, 5], [0, 6], [1, 2], [1, 3], [1, 4], [1, 5], [1, 6], [2, 3], [2, 4], [2, 5], [2, 6], [3, 4], [3, 5], [3, 6], [4, 5], [4, 6], [5, 6]],
+              [[1, 0], [2, 0], [3, 0], [4, 0], [5, 0], [6, 0], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [3, 2], [4, 2], [5, 2], [6, 2], [4, 3], [5, 3], [6, 3], [5, 4], [6, 4], [6, 5]],
+              [[0, 1], [0, 2], [0, 3], [0, 4], [0, 5], [0, 6], [1, 2], [1, 3], [1, 4], [1, 5], [1, 6], [2, 3], [2, 4], [2, 5], [2, 6], [3, 4], [3, 5], [3, 6], [4, 5], [4, 6], [5, 6]],
+              [[1, 0], [2, 0], [3, 0], [4, 0], [5, 0], [6, 0], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [3, 2], [4, 2], [5, 2], [6, 2], [4, 3], [5, 3], [6, 3], [5, 4], [6, 4], [6, 5]],
+              [[0, 1], [0, 2], [0, 3], [0, 4], [0, 5], [0, 6], [1, 2], [1, 3], [1, 4], [1, 5], [1, 6], [2, 3], [2, 4], [2, 5], [2, 6], [3, 4], [3, 5], [3, 6], [4, 5], [4, 6], [5, 6]],
+              [[1, 0], [2, 0], [3, 0], [4, 0], [5, 0], [6, 0], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [3, 2], [4, 2], [5, 2], [6, 2], [4, 3], [5, 3], [6, 3], [5, 4], [6, 4], [6, 5]]
+            ],
+            [
+              [[0, 1], [0, 2], [0, 3], [0, 4], [0, 5], [0, 6], [1, 2], [1, 3], [1, 4], [1, 5], [1, 6], [2, 3], [2, 4], [2, 5], [2, 6], [3, 4], [3, 5], [3, 6], [4, 5], [4, 6], [5, 6]],
+              [[1, 0], [2, 0], [3, 0], [4, 0], [5, 0], [6, 0], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [3, 2], [4, 2], [5, 2], [6, 2], [4, 3], [5, 3], [6, 3], [5, 4], [6, 4], [6, 5]],
+              [[0, 1], [0, 2], [0, 3], [0, 4], [0, 5], [0, 6], [1, 2], [1, 3], [1, 4], [1, 5], [1, 6], [2, 3], [2, 4], [2, 5], [2, 6], [3, 4], [3, 5], [3, 6], [4, 5], [4, 6], [5, 6]],
+              [[1, 0], [2, 0], [3, 0], [4, 0], [5, 0], [6, 0], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [3, 2], [4, 2], [5, 2], [6, 2], [4, 3], [5, 3], [6, 3], [5, 4], [6, 4], [6, 5]],
+              [[0, 1], [0, 2], [0, 3], [0, 4], [0, 5], [0, 6], [1, 2], [1, 3], [1, 4], [1, 5], [1, 6], [2, 3], [2, 4], [2, 5], [2, 6], [3, 4], [3, 5], [3, 6], [4, 5], [4, 6], [5, 6]],
+              [[1, 0], [2, 0], [3, 0], [4, 0], [5, 0], [6, 0], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [3, 2], [4, 2], [5, 2], [6, 2], [4, 3], [5, 3], [6, 3], [5, 4], [6, 4], [6, 5]]
+            ]
+          ],
+          "initialization": "native first two base layers, extra trainable layers at zero",
+          "layers_R1_to_R6": [5, 5, 5, 5, 6, 6],
+          "rzz_edges": [[0, 1], [0, 2], [0, 3], [0, 4], [0, 5], [0, 6], [1, 2], [1, 3], [1, 4], [1, 5], [1, 6], [2, 3], [2, 4], [2, 5], [2, 6], [3, 4], [3, 5], [3, 6], [4, 5], [4, 6], [5, 6]]
+        },
+        "feedback_encoding": "none",
+        "feedback_features": 0,
+        "inactive_modules": [
+          "key_preparations",
+          "value_preparations",
+          "query_features"
+        ],
+        "layers": [5, 5, 5, 5, 6, 6],
+        "model_version": "q_readout_deep_bypass_v1_20261217"
+      }
+    },
+    "FourQubitQuADD": {
+      "extends": "TracedQuery",
+      "fields": {
+        "denoiser_architecture": {
+          "chronological_blocks": [
+            "local RY/RX/RZ",
+            "all-pair RZZ",
+            "directed CRX"
+          ],
+          "coupling_feedback": "shared across attention outcomes; original local-angle feedback preserved",
+          "crx_edges_by_layer": [
+            [[0, 1], [0, 2], [0, 3], [0, 4], [0, 5], [0, 6], [0, 7], [0, 8], [0, 9], [0, 10], [0, 11], [0, 12], [1, 2], [1, 3], [1, 4], [1, 5], [1, 6], [1, 7], [1, 8], [1, 9], [1, 10], [1, 11], [1, 12], [2, 3], [2, 4], [2, 5], [2, 6], [2, 7], [2, 8], [2, 9], [2, 10], [2, 11], [2, 12], [3, 4], [3, 5], [3, 6], [3, 7], [3, 8], [3, 9], [3, 10], [3, 11], [3, 12], [4, 5], [4, 6], [4, 7], [4, 8], [4, 9], [4, 10], [4, 11], [4, 12], [5, 6], [5, 7], [5, 8], [5, 9], [5, 10], [5, 11], [5, 12], [6, 7], [6, 8], [6, 9], [6, 10], [6, 11], [6, 12], [7, 8], [7, 9], [7, 10], [7, 11], [7, 12], [8, 9], [8, 10], [8, 11], [8, 12], [9, 10], [9, 11], [9, 12], [10, 11], [10, 12], [11, 12]],
+            [[1, 0], [2, 0], [3, 0], [4, 0], [5, 0], [6, 0], [7, 0], [8, 0], [9, 0], [10, 0], [11, 0], [12, 0], [2, 1], [3, 1], [4, 1], [5, 1], [6, 1], [7, 1], [8, 1], [9, 1], [10, 1], [11, 1], [12, 1], [3, 2], [4, 2], [5, 2], [6, 2], [7, 2], [8, 2], [9, 2], [10, 2], [11, 2], [12, 2], [4, 3], [5, 3], [6, 3], [7, 3], [8, 3], [9, 3], [10, 3], [11, 3], [12, 3], [5, 4], [6, 4], [7, 4], [8, 4], [9, 4], [10, 4], [11, 4], [12, 4], [6, 5], [7, 5], [8, 5], [9, 5], [10, 5], [11, 5], [12, 5], [7, 6], [8, 6], [9, 6], [10, 6], [11, 6], [12, 6], [8, 7], [9, 7], [10, 7], [11, 7], [12, 7], [9, 8], [10, 8], [11, 8], [12, 8], [10, 9], [11, 9], [12, 9], [11, 10], [12, 10], [12, 11]]
+          ],
+          "initialization": "original common parameters; added RZZ and CRX angles zero",
+          "rzz_edges": [[0, 1], [0, 2], [0, 3], [0, 4], [0, 5], [0, 6], [0, 7], [0, 8], [0, 9], [0, 10], [0, 11], [0, 12], [1, 2], [1, 3], [1, 4], [1, 5], [1, 6], [1, 7], [1, 8], [1, 9], [1, 10], [1, 11], [1, 12], [2, 3], [2, 4], [2, 5], [2, 6], [2, 7], [2, 8], [2, 9], [2, 10], [2, 11], [2, 12], [3, 4], [3, 5], [3, 6], [3, 7], [3, 8], [3, 9], [3, 10], [3, 11], [3, 12], [4, 5], [4, 6], [4, 7], [4, 8], [4, 9], [4, 10], [4, 11], [4, 12], [5, 6], [5, 7], [5, 8], [5, 9], [5, 10], [5, 11], [5, 12], [6, 7], [6, 8], [6, 9], [6, 10], [6, 11], [6, 12], [7, 8], [7, 9], [7, 10], [7, 11], [7, 12], [8, 9], [8, 10], [8, 11], [8, 12], [9, 10], [9, 11], [9, 12], [10, 11], [10, 12], [11, 12]]
+        },
+        "outgoing_query_readout": {
+          "basis": [
+            "X",
+            "X",
+            "X",
+            "X"
+          ],
+          "j_order": [
+            "++++",
+            "+++-",
+            "++-+",
+            "++--",
+            "+-++",
+            "+-+-",
+            "+--+",
+            "+---",
+            "-+++",
+            "-++-",
+            "-+-+",
+            "-+--",
+            "--++",
+            "--+-",
+            "---+",
+            "----"
+          ],
+          "query_copies_added": 0,
+          "record": [
+            "alpha",
+            "beta",
+            "ell",
+            "16*m+j"
+          ],
+          "stages": [1, 2, 3, 4, 5, 6]
+        },
+        "simulator": "compact_fixed_bank_x_readout_v1",
+        "system_qubits": 4
+      }
+    }
+  },
+  "module_names": [
+    "",
+    "denoisers",
+    "denoisers.0",
+    "denoisers.1",
+    "denoisers.2",
+    "denoisers.3",
+    "denoisers.4",
+    "denoisers.5",
+    "key_preparations",
+    "key_preparations.0",
+    "key_preparations.1",
+    "key_preparations.1.0",
+    "key_preparations.1.1",
+    "key_preparations.1.2",
+    "key_preparations.1.3",
+    "key_preparations.2",
+    "key_preparations.2.0",
+    "key_preparations.2.1",
+    "key_preparations.2.2",
+    "key_preparations.2.3",
+    "key_preparations.3",
+    "key_preparations.3.0",
+    "key_preparations.3.1",
+    "key_preparations.3.2",
+    "key_preparations.3.3",
+    "key_preparations.4",
+    "key_preparations.4.0",
+    "key_preparations.4.1",
+    "key_preparations.4.2",
+    "key_preparations.4.3",
+    "key_preparations.5",
+    "key_preparations.5.0",
+    "key_preparations.5.1",
+    "key_preparations.5.2",
+    "key_preparations.5.3",
+    "query_features",
+    "query_features.0",
+    "query_features.1",
+    "query_features.2",
+    "query_features.3",
+    "query_features.4",
+    "query_features.5",
+    "value_preparations",
+    "value_preparations.0",
+    "value_preparations.1",
+    "value_preparations.1.0",
+    "value_preparations.1.1",
+    "value_preparations.1.2",
+    "value_preparations.1.3",
+    "value_preparations.2",
+    "value_preparations.2.0",
+    "value_preparations.2.1",
+    "value_preparations.2.2",
+    "value_preparations.2.3",
+    "value_preparations.3",
+    "value_preparations.3.0",
+    "value_preparations.3.1",
+    "value_preparations.3.2",
+    "value_preparations.3.3",
+    "value_preparations.4",
+    "value_preparations.4.0",
+    "value_preparations.4.1",
+    "value_preparations.4.2",
+    "value_preparations.4.3",
+    "value_preparations.5",
+    "value_preparations.5.0",
+    "value_preparations.5.1",
+    "value_preparations.5.2",
+    "value_preparations.5.3"
+  ],
+  "module_version": 1
+}

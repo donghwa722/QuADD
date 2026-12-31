@@ -1,0 +1,3 @@
+# The SHA-256 manifests refer to the exact bytes of the recorded files.
+* -text
+*.npz binary

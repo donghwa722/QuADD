@@ -1,0 +1,9 @@
+metric,bypass,full
+energy_mae,0.40608,0.07565
+magnetization_x_mae,0.13535,0.02413
+correlation_zz_mae,0.11245,0.02545
+heat_capacity_mae,0.16489,0.05066
+matching_fidelity,0.64715,0.72884
+mmd_squared,0.03805,0.01662
+purity,0.53406,0.73342
+mode_weight_total_variation,0.05625,0.05723
