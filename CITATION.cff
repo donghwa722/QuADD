@@ -2,6 +2,8 @@ cff-version: 1.2.0
 message: "If you use QuADD in your research, please cite this software."
 type: software
 title: "QuADD: Quantum denoising diffusion with quantum attention"
+version: "1.0.0"
+repository-code: "https://github.com/donghwa722/QuADD"
 authors:
   - family-names: Ji
     given-names: Donghwa
